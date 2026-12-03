@@ -1,0 +1,5 @@
+{
+  "name": "StationSKI",
+  "description": "Ski Station Management REST API (Spring Boot to Node.js Express migration)",
+  "requestFramePermissions": []
+}
