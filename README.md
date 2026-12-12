@@ -4,17 +4,6 @@
 
 ---
 
-## Table of Contents
-
-- [Project Overview](#project-overview)
-- [CI/CD Pipeline Screenshot](#cicd-pipeline-screenshot)
-- [Core Domain & API Endpoints](#core-domain--api-endpoints)
-- [Infrastructure & Tooling Stack](#infrastructure--tooling-stack)
-- [Getting Started](#getting-started)
-- [Project Structure](#project-structure)
-
----
-
 ## Project Overview
 
 StationSKI models the operations of a ski resort—managing skiers, ski instructors, slopes (*pistes*), courses, weekly registrations, and seasonal subscriptions—while demonstrating production-grade DevOps automation:
